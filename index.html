@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>G0249: Broken Doll</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-wrapper">
+    <header class="game-header">
+      <div class="title-badge">G0249 // BROKEN DOLL</div>
+      <div class="controls-hint">
+        <span><kbd>WASD</kbd> / <kbd>Arrows</kbd> Move</span>
+        <span><kbd>Shift</kbd> Sprint</span>
+        <span><kbd>F</kbd> Flashlight</span>
+        <span><kbd>E</kbd> Hide / Interact</span>
+      </div>
+    </header>
+
+    <div class="canvas-container">
+      <canvas id="gameCanvas" width="960" height="640"></canvas>
+
+      <!-- Title / Start Overlay -->
+      <div id="startScreen" class="overlay active">
+        <div class="overlay-card">
+          <p class="eyebrow">PSYCHOLOGICAL SURVIVAL HORROR</p>
+          <h1>BROKEN DOLL</h1>
+          <p class="subtitle">
+            Trapped inside the dollmaker's manor. Collect all <strong>3 Brass Keys</strong>
+            and reach the <strong>Main Gate</strong> before the porcelain dolls catch you.
+          </p>
+          <ul class="tips">
+            <li><strong>Flashlight (F):</strong> Reveals the dark, but drains battery and attracts the Matriarch.</li>
+            <li><strong>Porcelain Dolls:</strong> Freeze when caught in your flashlight beam—but stalk you in the dark.</li>
+            <li><strong>Wardrobes (E):</strong> Press E near a wardrobe to hide when being chased.</li>
+          </ul>
+          <button id="startBtn" class="btn-primary">ENTER THE MANOR</button>
+        </div>
+      </div>
+
+      <!-- Game Over Overlay -->
+      <div id="gameOverScreen" class="overlay">
+        <div class="overlay-card danger">
+          <p class="eyebrow">YOU WERE FOUND</p>
+          <h2>SHATTERED</h2>
+          <p id="deathReason" class="subtitle">The porcelain dolls claimed another soul.</p>
+          <button id="retryBtn" class="btn-primary">TRY AGAIN</button>
+        </div>
+      </div>
+
+      <!-- Victory Overlay -->
+      <div id="victoryScreen" class="overlay">
+        <div class="overlay-card victory">
+          <p class="eyebrow">DAWN BREAKS</p>
+          <h2>ESCAPED</h2>
+          <p id="victoryStats" class="subtitle">You unlocked the main gate and survived the night.</p>
+          <button id="playAgainBtn" class="btn-primary">PLAY AGAIN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
